@@ -23,3 +23,6 @@ pear clear-cache
 
 9. Install Autoload
 pear install theseer/Autoload
+
+10. Install PhpLoc
+pear install pear.phpunit.de/phploc
