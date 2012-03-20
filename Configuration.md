@@ -29,3 +29,6 @@ pear clear-cache
 
 11. Install PHPcpd
 "pear install pear.phpunit.de/phpcpd"
+
+12. Install PHPdox
+"pear install pear.netpirates.net/phpDox"
