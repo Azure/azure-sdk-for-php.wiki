@@ -1,4 +1,4 @@
-1. Install PHP (VC9 x86 Thread Safe) from http://windows.php.net/download/. The zip should be used.
+1. Install PHP - 5.3.10 (VC9 x86 Thread Safe) from http://windows.php.net/download/. The zip should be used.
 2. Install ant from http://ant.apache.org/
 3. Change PHP.INI to:
 
