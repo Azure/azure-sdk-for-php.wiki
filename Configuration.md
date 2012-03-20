@@ -22,7 +22,10 @@ pear clear-cache
 "pear install XML_Serializer"
 
 9. Install Autoload
-pear install theseer/Autoload
+"pear install theseer/Autoload"
 
 10. Install PHPloc
-pear install pear.phpunit.de/phploc
+"pear install pear.phpunit.de/phploc"
+
+11. Install PHPcpd
+"pear install pear.phpunit.de/phpcpd"
