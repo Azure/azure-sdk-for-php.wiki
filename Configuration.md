@@ -2,11 +2,11 @@
 2. Install ant from http://ant.apache.org/
 3. Change PHP.INI to:
 
-(do this part)
+(TODO: add steps required in PHP.ini)
 
 4. Install PEAR
 
-(add steps to install PEAR)
+(TODO: add steps to install PEAR)
 
 5. Change Pear configurations
 pear config-set auto_discover 1
