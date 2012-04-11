@@ -108,6 +108,7 @@ The source code of Autoload is available at the [this website](https://github.co
 The binary of xDebug can be found at http://xdebug.org/download.php, please find one according to your machine's configuration.
 
 ### Install TMG client
+[andrerod: this section should also not be on the public wiki...]
 Please go to this website and pick the right version of the client according to your machine's OS type and install it following the instructions.
 
 ### Configure Azure Credential 
