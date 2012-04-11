@@ -1,3 +1,5 @@
+[andrerod: we should split this into Windows and Linux tracks...]
+
 ### Accessing PHP SDK source code from GitHub
 1. Install git client from [here](http://help.github.com/win-set-up-git/).
 2. For MSFT employees, ask antonba to give you pull/push permissions to azure-sdk-for-php.
