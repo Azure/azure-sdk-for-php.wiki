@@ -1,6 +1,7 @@
 ### Accessing PHP SDK source code from GitHub
 1. Install git client from [here](http://help.github.com/win-set-up-git/).
 2. For MSFT employees, ask antonba to give you pull/push permissions to azure-sdk-for-php.
+[andrerod: we should remove the msft employees part :) this wiki will be public at some point :)]
 
 ### Download PHP SDK source code from **dev branch** with your GitHub user
 You can perform this task either from GIT Bash or from GIT GUI.
@@ -14,7 +15,7 @@ From GIT Bash, type the following command.
 ### Install PHP and libraries
 Install PHP binary
 
-Download the version 5.3 thread safe version PHP in MSI format for Windows from here. Please do not choose .zip file which doesn't contain PEAR. During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
+Download the version 5.3 thread safe version PHP in MSI format for Windows from here. Please do not choose .zip file which doesn't contain PEAR [andrerod: we should actually use the zip as the MSI doesnt include all necessary extensions. The zip version is more complete and ive used it sucessfully in multiple machines]. During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
 
 This document assumes that PHP is installed in <code>C:\PHP</code>
 
