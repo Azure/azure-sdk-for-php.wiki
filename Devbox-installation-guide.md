@@ -40,6 +40,7 @@ In practice, PHP configuration comprises the following steps:
 * set fastcgi.impersonate = 0, search fastcgi.impersonate in php.ini, uncomment fastcgi.impersonate by removing ; at the beginning of the line, and set the value to 0. 
 * disabling fastcgi.logging, search fastcgi.logging in php.ini, uncomment fastcgi.logging by removing ; at the beginning of the line, set the value to 0.
 * set <code>date.timezone = "America/Los_Angeles"</code>
+* enable <code>extension=php_mbstring.dll</code>
 	
 ### Install, upgrade and configure PEAR
 From PHP source directory, type
