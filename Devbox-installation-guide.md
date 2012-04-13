@@ -19,8 +19,8 @@ From Git Bash, type the following command
 
 ## Install PHP and libraries
 ### Install PHP binary
-
-Download the version 5.3 thread safe version PHP you can use either:
+[deepakv: there would be users who already have php installed like by using webpi which install non thread safe version of php, so this section could be skipped by those users or this section could be confusing to the user that this sdk would only work with thread safe version??]
+Download the version 5.3 thread safe version PHP you can use either: 
 
 * MSI: in this case make sure to include the <code>php_info</code> and <code>php_xls</code> as they are not included by default.
 
@@ -44,7 +44,7 @@ In practice, PHP configuration comprises the following steps:
 	
 ### Install, upgrade and configure PEAR
 From PHP source directory, type
-
+[deepakv: I didn;t have go-pear may be a clue on where to get it would help?]
 * <code>go-pear.bat</code>
 * select system for the system|local 
 * type enter for all the questions. 
@@ -120,6 +120,7 @@ Please go to this website and pick the right version of the client according to 
 ### Configure Windows Azure Credentials
 The unit test requires access of Windows Azure account, we need to pass a pair of valid Windows Azure storage account and Windows Azure storage key to the unit test by setting <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code> in the environment variable.
 
+[deepakv: following would be internal only detail]
 If you do not have your own <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code>, please login your windows azure account to create them through <code>http://windows.azure.com</code>. If you do not have the corporate account to access this website, please contact Amit Sharma (amitshar) 
 
 ### Run the build (including unit test)
@@ -134,7 +135,7 @@ Download Java Runtime from [here](http://www.oracle.com/technetwork/java/javase/
 Netbeans is our perferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
 FAQ
-
+[deepakv: I feel this should go to the 'Install Autoload' section, while I am installing autoload if an error occurs I might not scroll down to see the FAQ , instead I would immediately start binging for the error]
 1. What if I see the following error message during the installation of Autoload?
 
     theseer/DirectoryScanner requires PHP extension "fileinfo"
