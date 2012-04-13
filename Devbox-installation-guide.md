@@ -1,6 +1,7 @@
 [andrerod: we should split this into Windows and Linux tracks...]
 
-### Accessing PHP SDK source code from GitHub
+## Accessing PHP SDK source code from GitHub
+### Before you start
 1. Install git client from [here](http://help.github.com/win-set-up-git/).
 2. For MSFT employees, ask antonba to give you pull/push permissions to azure-sdk-for-php.
 [andrerod: we should remove the msft employees part :) this wiki will be public at some point :)]
@@ -8,21 +9,29 @@
 ### Download PHP SDK source code from **dev branch** with your GitHub user
 You can perform this task either from GIT Bash or from GIT GUI.
 
-From GIT GUI, use the following URL :
-    <code>https://YourGitHubLogin@github.com/WindowsAzure/azure-sdk-for-php.git</code>
+From Git Gui, use the following URL
 
-From GIT Bash, type the following command. 
-    <code>git clone -b dev  https://YourGitHubLogin@github.com/WindowsAzure/azure-sdk-for-php.git</code>
+    https://YourGitHubLogin@github.com/WindowsAzure/azure-sdk-for-php.git
 
-### Install PHP and libraries
-Install PHP binary
+From Git Bash, type the following command
 
-Download the version 5.3 thread safe version PHP in MSI format for Windows from here. Please do not choose .zip file which doesn't contain PEAR [andrerod: we should actually use the zip as the MSI doesnt include all necessary extensions. The zip version is more complete and ive used it sucessfully in multiple machines]. During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
+    git clone -b dev  https://YourGitHubLogin@github.com/WindowsAzure/azure-sdk-for-php.git
+
+## Install PHP and libraries
+### Install PHP binary
+
+Download the version 5.3 thread safe version PHP you can use either:
+
+* MSI: in this case make sure to include the <code>php_info</code> and <code>php_xls</code> as they are not included by default.
+
+* .zip: you should get copy from <code>go-pear</code> because sometimes it's not included with the download.
+
+During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
 
 This document assumes that PHP is installed in <code>C:\PHP</code>
 
 ### Configure the PHP
-The complete instruction on configuring PHP on your machine is available here at :  http://www.php.net/manual/en/install.windows.manual.php
+The complete instruction on configuring PHP on your machine is available here at [this link](http://www.php.net/manual/en/install.windows.manual.php).
 
 In practice, PHP configuration comprises the following steps:
 
@@ -38,14 +47,14 @@ From PHP source directory, type
 * <code>go-pear.bat</code>
 * select system for the system|local 
 * type enter for all the questions. 
-* when go-pear.bat is completed, a new file C:\PHP\PEAR_ENV.reg will be created. Double click this file to register it. 
+* when go-pear.bat is completed, a new file <code>C:\PHP\PEAR_ENV.reg</code> will be created. Double click this file to register it. 
 * upgrade PEAR to the latest version by executing this command: <code>pear upgrade PEAR</code>
 
 ### Install required libraries:
 Note: if you faced any problem first thing to do is to execute these commands:
 
-* <code>pear clear-cache</code>
-* <code>pear config-set preferred_state beta</code>
+    pear clear-cache
+    pear config-set preferred_state beta
 
 If that didn't work then you should tackle your mind and figure out the reason!
 
@@ -87,32 +96,28 @@ Ensure that the following bat files reference the correct path to php.exe within
 * phpmd.bat 
 * phpunit.bat
 
-### Install AutoLoad
-The source code of Autoload is available at the [this website](https://github.com/theseer/Autoload), however, the installation can be completed in PEAR alone. The following three command will help you install Autoload:
+### Install Autoload
+The source code of Autoload is available at the [this website](https://github.com/theseer/Autoload), however, the installation can be completed in PEAR alone. The following three command will help you install Autoload.
 
-   <code>pear channel-discover pear.netpirates.net</code>
-
-   <code>pear channel-discover components.ez.no</code>
-
-   <code>pear install theseer/Autoload</code>
+    pear channel-discover pear.netpirates.net
+    pear channel-discover components.ez.no
+    pear install theseer/Autoload
 
 ### Install phpDox
 
-   <code>pear config-set preferred_state alpha</code>
-
-   <code>pear config-set auto_discover 1</code>
-
-   <code>pear install pear.netpirates.net/phpDox</code>
+    pear config-set preferred_state alpha
+    pear config-set auto_discover 1
+    pear install pear.netpirates.net/phpDox
 
 ### Install xDebug 
-The binary of xDebug can be found at http://xdebug.org/download.php, please find one according to your machine's configuration.
+The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration.
 
 ### Install TMG client
 [andrerod: this section should also not be on the public wiki...]
 Please go to this website and pick the right version of the client according to your machine's OS type and install it following the instructions.
 
-### Configure Azure Credential 
-The unit test requires access of Azure Account, we need to pass a pair of valid Azure account and Azure key to the unit test by setting <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code> in the environment variable.
+### Configure Windows Azure Credentials
+The unit test requires access of Windows Azure account, we need to pass a pair of valid Windows Azure storage account and Windows Azure storage key to the unit test by setting <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code> in the environment variable.
 
 If you do not have your own <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code>, please login your windows azure account to create them through <code>http://windows.azure.com</code>. If you do not have the corporate account to access this website, please contact Amit Sharma (amitshar) 
 
@@ -124,21 +129,20 @@ using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
 ### Install Java Runtime
 Download Java Runtime from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk-7u3-download-1501626.html) and install. For 32 bit operating system, install jdk-7u3-windows-i586.exe, for 64 bit operating system, install jdk-7u3-windows-x64.exe.  
 
-Install Netbeans
-Netbeans is the php editor. Download NetBeans full version from here and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
-
+### Install Netbeans
+Netbeans is our perferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
 FAQ
 
-1. What if I see the following error message during the installation of AutoLoad?
+1. What if I see the following error message during the installation of Autoload?
 
-theseer/DirectoryScanner requires PHP extension "fileinfo"
-theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
-No valid packages found
+    theseer/DirectoryScanner requires PHP extension "fileinfo"
+    theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
+    No valid packages found
 
-This is because fileinfo module hasn't been enabled. Make sure that php_fileinfo.dll reside in ext directory. If php_fileinfo.dll doesn't exist in ext directory, please download the zip file, and manually copy php_fileinfo.dll to the ext directory. 
+This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory. 
 
 2. What if we encounter "cannot find the release" error during pear package installation?
 
-Pear clear-cache
-pear config-set auto_discover 1
+    pear clear-cache
+    pear config-set auto_discover 1
