@@ -120,7 +120,7 @@ Please go to this website and pick the right version of the client according to 
 ### Configure Windows Azure Credentials
 The unit test requires access of Windows Azure account, we need to pass a pair of valid Windows Azure storage account and Windows Azure storage key to the unit test by setting <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code> in the environment variable.
 
-[deepakv: following would be internal only detail]
+
 If you do not have your own <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code>, please login your windows azure account to create them through <code>http://windows.azure.com</code>. If you do not have the corporate account to access this website, please contact Amit Sharma (amitshar) 
 
 ### Run the build (including unit test)
