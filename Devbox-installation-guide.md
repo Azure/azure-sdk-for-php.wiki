@@ -19,7 +19,7 @@ From Git Bash, type the following command
 
 ## Install PHP and libraries
 ### Install PHP binary
-[deepakv: there would be users who already have php installed like by using webpi which install non thread safe version of php, so this section could be skipped by those users or this section could be confusing to the user that this sdk would only work with thread safe version??]
+[deepakv: there would be users who already have php installed like by using webpi which install non thread safe version of php, so this section could be skipped by those users. It could also be that this section might confuse the user that this sdk would only work with thread safe version??]
 Download the version 5.3 thread safe version PHP you can use either: 
 
 * MSI: in this case make sure to include the <code>php_info</code> and <code>php_xls</code> as they are not included by default.
