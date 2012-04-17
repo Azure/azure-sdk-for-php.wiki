@@ -146,9 +146,4 @@ FAQ
     theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
     No valid packages found
 
-This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory. 
-
-2. What if we encounter "cannot find the release" error during pear package installation?
-
-    pear clear-cache
-    pear config-set auto_discover 1
+This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory.
