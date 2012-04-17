@@ -138,7 +138,7 @@ Download Java Runtime from [here](http://www.oracle.com/technetwork/java/javase/
 ### Install Netbeans
 Netbeans is our perferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
-FAQ
+### FAQ
 [deepakv: I feel this should go to the 'Install Autoload' section, while I am installing autoload if an error occurs I might not scroll down to see the FAQ , instead I would immediately start binging for the error]
 1. What if I see the following error message during the installation of Autoload?
 
