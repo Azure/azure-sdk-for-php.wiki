@@ -110,6 +110,10 @@ The source code of Autoload is available at the [this website](https://github.co
     pear config-set auto_discover 1
     pear install pear.netpirates.net/phpDox
 
+### Install vfsStream (Virtual File Stream)
+    pear channel-discover pear.php-tools.net
+    pear install pat/vfsStream-alpha
+
 ### Install xDebug 
 The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration.
 
