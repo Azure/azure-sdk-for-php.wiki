@@ -16,7 +16,15 @@ In <code>builde/coverage/index.dashboard.html</code> you can find more stats abo
 * Class complexity.
 
 ## Check Style
-The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>.
+The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>. After running `phpcs-ci` task, results will appear in `build/logs/checkstyle.xml`.
+
+## API documentation
+## Software metric analysis
+## Duplicate code analysis
+## JDepend
+## Violations
+## Test Results
+## Code browser 
 
 ## Continuous Integration (MSFT only)
 The project uses Jenkins as it's CI server and you can setup Windows Azure SDK for PHP on our own Jenkins in [this link](http://jenkins-ci.org/). Further we are following popular template for PHP projects hosted on Jenkins which can be found in [this link](http://jenkins-php.org/).
