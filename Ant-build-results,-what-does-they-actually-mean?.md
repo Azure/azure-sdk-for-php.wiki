@@ -16,10 +16,13 @@ In <code>builde/coverage/index.dashboard.html</code> you can find more stats abo
 * Class complexity.
 
 ## Check Style
-The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>. After running `phpcs-ci` task, results will appear in `build/logs/checkstyle.xml`.
+The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>. After running `phpcs-ci` task, results will appear in `build/logs/checkstyle.xml`. You must take care of errors and fix them because they affect the `PEAR` guidelines. Where warnings are just recommended style issues.
 
 ## API documentation
+This task does generates HTML documentation for the SDK APIs.
+
 ## Software metric analysis
+
 ## Duplicate code analysis
 ## JDepend
 ## Violations
