@@ -21,8 +21,8 @@ The code convention rules for the SDK can be found in <code>build/phpcs.xml</cod
 ## API documentation
 This task does generates HTML documentation for the SDK APIs.
 
-## Software metric analysis
-
+## Software metric analysis and JDepend
+Read more about that from [this link](http://pdepend.org/documentation/what-is-php-depend.html)
 ## Duplicate code analysis
 ## JDepend
 ## Violations
