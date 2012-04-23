@@ -85,7 +85,7 @@ Installation bottom line:
 PHP QA tools include the unit test, checkstyle,  code analysis and many other tools that is useful to ensure high quality PHP coding standard.
 
     pear config-set auto_discover 1
-    pear install pear.phpqatools.org/phpqatools PHPDocumentor
+    pear install pear.phpqatools.org/phpqatools pear.netpirates.net/phpDox
 
 Ensure that the following bat files reference the correct path to php.exe within them:
 * pdependent.bat
