@@ -87,6 +87,13 @@ PHP QA tools include the unit test, checkstyle,  code analysis and many other to
     pear config-set auto_discover 1
     pear install pear.phpqatools.org/phpqatools pear.netpirates.net/phpDox
 
+### Install Autoload
+The source code of Autoload is available at the [this website](https://github.com/theseer/Autoload), however, the installation can be completed in PEAR alone. The following three command will help you install Autoload.
+
+    pear channel-discover pear.netpirates.net
+    pear channel-discover components.ez.no
+    pear install theseer/Autoload
+
 Ensure that the following bat files reference the correct path to php.exe within them:
 * pdependent.bat
 * phpab.bat
@@ -96,19 +103,6 @@ Ensure that the following bat files reference the correct path to php.exe within
 * phploc.bat
 * phpmd.bat 
 * phpunit.bat
-
-### Install Autoload
-The source code of Autoload is available at the [this website](https://github.com/theseer/Autoload), however, the installation can be completed in PEAR alone. The following three command will help you install Autoload.
-
-    pear channel-discover pear.netpirates.net
-    pear channel-discover components.ez.no
-    pear install theseer/Autoload
-
-### Install phpDox
-
-    pear config-set preferred_state alpha
-    pear config-set auto_discover 1
-    pear install pear.netpirates.net/phpDox
 
 ### Install vfsStream (Virtual File Stream)
     pear channel-discover pear.php-tools.net
