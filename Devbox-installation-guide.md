@@ -115,10 +115,21 @@ The binary of xDebug can be found [here](http://xdebug.org/download.php), please
 Please go to this website and pick the right version of the client according to your machine's OS type and install it following the instructions.
 
 ### Configure Windows Azure Credentials
-The unit test requires access of Windows Azure account, we need to pass a pair of valid Windows Azure storage account and Windows Azure storage key to the unit test by setting <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code> in the environment variable.
+The unit test requires access of Windows Azure so we need to add some environment variables to get that done.
 
+For storage services add:
 
-If you do not have your own <code>AZURE_ACCOUNT</code> and <code>AZURE_KEY</code>, please login your windows azure account to create them through <code>http://windows.azure.com</code>. If you do not have the corporate account to access this website, please contact Amit Sharma (amitshar) 
+`AZURE_STORAGE_ACCOUNT`: name of the storage account used.
+
+`AZURE_STORAGE_KEY`: name of the storage account used.
+
+For Service Management add:
+
+`SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
+
+`SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
+
+If you do not have your own credentials, contact Amit Sharma (amitshar)
 
 ### Run the build (including unit test)
 using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
@@ -140,3 +151,8 @@ Netbeans is our perferred php editor you can pick up anything that you like. Dow
     No valid packages found
 
 This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory.
+
+2. When I type `ant` the build fail in `phpunit` task without specifying any errors :(
+
+* Make sure that you've installed all required libraries and PHP extensions.
+* Make sure that you've added the environment variables and they are reflected in the cmd or NetBeans.
