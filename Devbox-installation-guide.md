@@ -129,7 +129,12 @@ For Service Management add:
 
 `SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
 
-If you do not have your own credentials, contact Amit Sharma (amitshar)
+You to have these credentials you just need Windows Azure subscription Id which will let you:
+* Create storage service (`AZURE_STORAGE_ACCOUNT` and `AZURE_STORAGE_KEY`)
+* Add management certificate to this subscription then use it is *.pem path. (`SERVICE_MANAGEMENT_CERTIFICATE_PATH`)
+To add a management certificate read more about [Managing Certificates in Windows Azure](http://msdn.microsoft.com/en-us/library/windowsazure/gg981929.aspx)
+
+ If you do not have your own credentials, contact Amit Sharma (amitshar)
 
 ### Run the build (including unit test)
 using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
