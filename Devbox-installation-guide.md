@@ -127,7 +127,7 @@ For Service Management add:
 
 `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
 
-`SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
+`SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. The \ sign in the path need to be escaped. For example c:\certificate\testCert.pem should be c:/certificate/testCert.pem . 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 * Create storage service (`AZURE_STORAGE_ACCOUNT` and `AZURE_STORAGE_KEY`)
