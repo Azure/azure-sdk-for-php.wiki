@@ -135,7 +135,7 @@ To to have these credentials you just need Windows Azure subscription Id which w
 
 To add a management certificate read more about [Managing Certificates in Windows Azure](http://msdn.microsoft.com/en-us/library/windowsazure/gg981929.aspx)
 
- If you do not have your own credentials, contact Amit Sharma (amitshar)
+ If you do know what is your team Sandbox subscription Id , contact Amit Sharma `Sharma.Amit@microsoft.com`
 
 ### Run the build (including unit test)
 using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
