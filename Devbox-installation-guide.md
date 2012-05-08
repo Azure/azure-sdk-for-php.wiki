@@ -1,5 +1,4 @@
 
-
 ## Accessing PHP SDK source code from GitHub
 ### Before you start
 1. Install git client from [here](http://help.github.com/win-set-up-git/).
@@ -132,9 +131,10 @@ The Service Management unit tests use the following environment variables:
 The \ sign in the path need to be escaped. For example c:\certificate\testCert.pem should be c:/certificate/testCert.pem .
 
 The Service Bus unit tests use the following environment variables:
-'SERVICE_BUS_NAMESPACE' : The name space of the service bus. 
-'WRAP_AUTHENTICATION_NAME' : The user name of the WRAP service. 
-'WRAP_PASSWORD' : The password of the WRAP service. 
+
+`SERVICE_BUS_NAMESPACE`: The name space of the service bus. 
+`WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
+`WRAP_PASSWORD` : The password of the WRAP service. 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 * Create storage service (`AZURE_STORAGE_ACCOUNT` and `AZURE_STORAGE_KEY`)
