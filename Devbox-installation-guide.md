@@ -1,4 +1,4 @@
-[andrerod: we should split this into Windows and Linux tracks...]
+
 
 ## Accessing PHP SDK source code from GitHub
 ### Before you start
@@ -115,21 +115,26 @@ The binary of xDebug can be found [here](http://xdebug.org/download.php), please
 Please go to this website and pick the right version of the client according to your machine's OS type and install it following the instructions.
 
 ### Configure Windows Azure Credentials
-The unit test requires access of Windows Azure so we need to add some environment variables to get that done.
+The unit test requires authenticated access of Windows Azure, a few environment variables need to be configured on the dev box to enable unit test to get authorized properly. 
 
-For storage services add:
+The storage service unit tests use the following environment variables:
 
 `AZURE_STORAGE_ACCOUNT`: name of the storage account used.
 
 `AZURE_STORAGE_KEY`: name of the storage account used.
 
-For Service Management add:
+The Service Management unit tests use the following environment variables:
 
 `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
 
 `SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. 
 
-The \ sign in the path need to be escaped. For example c:\certificate\testCert.pem should be c:/certificate/testCert.pem . 
+The \ sign in the path need to be escaped. For example c:\certificate\testCert.pem should be c:/certificate/testCert.pem .
+
+The Service Bus unit tests use the following environment variables:
+'SERVICE_BUS_NAMESPACE' : The name space of the service bus. 
+'WRAP_AUTHENTICATION_NAME' : The user name of the WRAP service. 
+'WRAP_PASSWORD' : The password of the WRAP service. 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 * Create storage service (`AZURE_STORAGE_ACCOUNT` and `AZURE_STORAGE_KEY`)
