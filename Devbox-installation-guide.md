@@ -21,7 +21,7 @@ Download the version 5.3 thread safe version PHP you can use either:
 
 * MSI: in this case make sure to include the <code>php_info</code> and <code>php_xls</code> as they are not included by default.
 
-* .zip: you should get copy from <code>go-pear</code> because sometimes it's not included with the download.
+* .zip: you should get copy from <code>go-pear</code> because sometimes it's not included with the download. You might also need to copy the `fileinfo` extension from the zip into your installation.
 
 During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
 
