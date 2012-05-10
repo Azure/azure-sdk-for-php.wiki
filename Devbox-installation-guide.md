@@ -108,10 +108,6 @@ Ensure that the following bat files reference the correct path to php.exe within
 ### Install xDebug 
 The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration.
 
-### Install TMG client
-[andrerod: this section should also not be on the public wiki...]
-Please go to this website and pick the right version of the client according to your machine's OS type and install it following the instructions.
-
 ### Configure Windows Azure Credentials
 The unit test requires authenticated access of Windows Azure, a few environment variables need to be configured on the dev box to enable unit test to get authorized properly. 
 
