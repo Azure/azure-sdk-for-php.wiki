@@ -19,15 +19,34 @@ In <code>builde/coverage/index.dashboard.html</code> you can find more stats abo
 The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>. After running `phpcs-ci` task, results will appear in `build/logs/checkstyle.xml`. You must take care of errors and fix them because they affect the `PEAR` guidelines. Where warnings are just recommended style issues.
 
 ## API documentation
-This task does generates HTML documentation for the SDK APIs.
+This task does generates HTML documentation for the SDK APIs. The resulted files can be found in `build\api'
 
-## Software metric analysis and JDepend
-Read more about that from [this link](http://pdepend.org/documentation/what-is-php-depend.html)
+## Software metric analysis
+Applies basic software metrics on the source code and reports any violations. Read more about that from [this link](http://pdepend.org/documentation/what-is-php-depend.html). The analysis result is found in `build\pdepend`
+
 ## Duplicate code analysis
-## JDepend
-## Violations
-## Test Results
-## Code browser 
+Analyzes the code to detect if there are duplicate code segments. Read more about that from [this link](http://phpmd.org). Duplicate code result is found in `build\logs\pmd-cpd.xml`.
 
-## Continuous Integration (MSFT only)
-The project uses Jenkins as it's CI server and you can setup Windows Azure SDK for PHP on our own Jenkins in [this link](http://jenkins-ci.org/). Further we are following popular template for PHP projects hosted on Jenkins which can be found in [this link](http://jenkins-php.org/).
+## JDepend
+Analysis the object oriented structure and generate reports for that which includes:
+
+* Afferent Couplings
+* Efferent Couplings
+* Abstractness 
+* Instability 
+* Distance from the Main Sequence
+* Package Dependency Cycles 
+
+For more information about JDepend check [this link](http://clarkware.com/software/JDepend.html). The analysis result is found in this file `build\logs\jdepend.xml`
+
+## Violations
+The violations acts as summary for all violations that code has from check style, duplicate code and PHP-Depend violations.
+
+## Test Results
+Summarizes the unit test results and also groups the tests based on the packages. Checking for failed tests, successful tests and skipped tests is done from this report.
+
+## Code browser 
+A friendly tool to browse the code while including some of the analysis tool summary. This tool highlights lines with check style errors, duplicate code and even more. The classes are displayed based on the `@package` tag for each class. The generated files can be found in `build\code-browser`.
+
+## Continuous Integration
+The project uses Jenkins as it's CI server and you can setup Windows Azure SDK for PHP on our own Jenkins in [this link](http://jenkins-ci.org/). Further we are following popular template for PHP projects hosted on Jenkins which can be found in [this link](http://jenkins-php.org/). Using a machine on corp network, the CI server can be reached in [this link](http://andrerod-ci:8080/job/azure-sdk-for-php%20%28dev-main%29/).
