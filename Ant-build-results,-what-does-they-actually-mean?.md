@@ -19,7 +19,7 @@ In <code>builde/coverage/index.dashboard.html</code> you can find more stats abo
 The code convention rules for the SDK can be found in <code>build/phpcs.xml</code>. After running `phpcs-ci` task, results will appear in `build/logs/checkstyle.xml`. You must take care of errors and fix them because they affect the `PEAR` guidelines. Where warnings are just recommended style issues.
 
 ## API documentation
-This task does generates HTML documentation for the SDK APIs. The resulted files can be found in `build\api'
+This task generates HTML documentation for the SDK APIs. The resulted files can be found in `build\api`
 
 ## Software metric analysis
 Applies basic software metrics on the source code and reports any violations. Read more about that from [this link](http://pdepend.org/documentation/what-is-php-depend.html). The analysis result is found in `build\pdepend`
@@ -28,7 +28,7 @@ Applies basic software metrics on the source code and reports any violations. Re
 Analyzes the code to detect if there are duplicate code segments. Read more about that from [this link](http://phpmd.org). Duplicate code result is found in `build\logs\pmd-cpd.xml`.
 
 ## JDepend
-Analysis the object oriented structure and generate reports for that which includes:
+Analyzes the object oriented structure and generate reports for that which includes:
 
 * Afferent Couplings
 * Efferent Couplings
