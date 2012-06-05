@@ -62,6 +62,15 @@ Requires libraries are:
 * [Mail_Mime](http://pear.php.net/package/Mail_Mime): <code>pear install mail_mime</code>
 * [Mail_mimeDecode](http://pear.php.net/package/Mail_mimeDecode): <code>pear install Mail_mimeDecode</code>
 
+Optional libraries are:
+
+* [PEAR_PackageFileManager2](http://pear.php.net/package/PEAR_PackageFileManager2): `pear install PEAR_PackageFileManager2`
+* [Pirum](http://pirum.sensiolabs.org/):
+
+    `pear channel-discover pear.pirum-project.org`
+
+    `pear install pirum/Pirum`
+
 ## Run the build (and Unit Test)
 Azure SDK PHP build include PHP documentation, unit testing and more. It is driven by ANT build system.
 
@@ -91,12 +100,29 @@ The source code of Autoload is available at the [this website](https://github.co
     pear channel-discover components.ez.no
     pear install theseer/Autoload
 
+if you did that and faced error like this:
+
+    theseer/DirectoryScanner requires PHP extension "fileinfo"
+    theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
+    No valid packages found
+
+This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory.
+
+### Install PHP Documentor
+The package page is in [this link](http://www.phpdoc.org/) and below are installation steps:
+
+    pear channel-discover pear.phpdoc.org
+    pear install phpdoc/phpDocumentor-alpha
+
+### Install Graphviz
+This tool is used by PHP Documentor to generate class diagram. Install it from [here](http://www.graphviz.org/Download_windows.php)
+
 Ensure that the following bat files reference the correct path to php.exe within them:
 * pdependent.bat
 * phpab.bat
 * phpcb.bat
 * phpcpd.bat
-* phpdox.bat
+* phpdoc.bat
 * phploc.bat
 * phpmd.bat 
 * phpunit.bat
@@ -150,18 +176,9 @@ using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
 Download Java Runtime from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk-7u3-download-1501626.html) and install. For 32 bit operating system, install jdk-7u3-windows-i586.exe, for 64 bit operating system, install jdk-7u3-windows-x64.exe.  
 
 ### Install Netbeans
-Netbeans is our perferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
+Netbeans is our preferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
 ### FAQ
-[deepakv: I feel this should go to the 'Install Autoload' section, while I am installing autoload if an error occurs I might not scroll down to see the FAQ , instead I would immediately start binging for the error]
-1. What if I see the following error message during the installation of Autoload?
-
-    theseer/DirectoryScanner requires PHP extension "fileinfo"
-    theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
-    No valid packages found
-
-This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory.
-
 2. When I type `ant` the build fail in `phpunit` task without specifying any errors :(
 
 * Make sure that you've installed all required libraries and PHP extensions.
