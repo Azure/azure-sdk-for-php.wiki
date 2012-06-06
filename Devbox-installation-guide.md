@@ -1,12 +1,11 @@
 ## Accessing PHP SDK source code from GitHub
 ### Before you start
-1. Install git client from [here](http://help.github.com/win-set-up-git/).
-2. Obtain pull/push permissions to azure-sdk-for-php.
+1. Install the git client from [here](http://help.github.com/win-set-up-git/).
 
-### Download PHP SDK source code from **dev branch** with your GitHub user
-You can perform this task either from GIT Bash or from GIT GUI.
+### Download PHP SDK source code via Git
+You can perform this task either from Git Bash or from Git GUI:
 
-From Git Gui, use the following URL
+From the Git GUI, use the following URL:
 
     https://YourGitHubLogin@github.com/WindowsAzure/azure-sdk-for-php.git
 
@@ -17,13 +16,15 @@ From Git Bash, type the following command
 ## Install PHP and libraries
 ### Install PHP binary
 [deepakv: there would be users who already have php installed like by using webpi which install non thread safe version of php, so this section could be skipped by those users. It could also be that this section might confuse the user that this sdk would only work with thread safe version??]
-Download the version 5.3 thread safe version PHP you can use either: 
 
-* MSI: in this case make sure to include the <code>php_info</code> and <code>php_xls</code> as they are not included by default.
+You need the **thread safe version** of PHP to be able to run the unit tests. Development is currently done using PHP v5.3.
 
-* .zip: you should get copy from <code>go-pear</code> because sometimes it's not included with the download. You might also need to copy the `fileinfo` extension from the zip into your installation.
+Download: 
 
-During installation, **please choose a target path that doesn't contain spaces**, which prohibit some scripts to run correctly on Windows. After completing the PHP installation, the PHP SDK code should be workable on the machine.
+* MSI: make sure to select the <code>Fileinfo</code> and <code>XSL</code> extensions when prompted by the installer as they are not selected by default.
+
+* .zip: you should get a copy of <code>go-pear</code> because sometimes it's not included with the download. You may need to manually install the <code>Fileinfo</code> and <code>XSL</code> extensions.
+During installation, **please choose a target path that doesn't contain spaces**, as this will prohibit some scripts to run correctly on Windows.
 
 This document assumes that PHP is installed in <code>C:\PHP</code>
 
