@@ -15,8 +15,6 @@ From Git Bash, type the following command
 
 ## Install PHP and libraries
 ### Install PHP binary
-[deepakv: there would be users who already have php installed like by using webpi which install non thread safe version of php, so this section could be skipped by those users. It could also be that this section might confuse the user that this sdk would only work with thread safe version??]
-
 You need the **thread safe version** of PHP to be able to run the unit tests. Development is currently done using PHP v5.3.
 
 Download: 
@@ -24,25 +22,38 @@ Download:
 * MSI: make sure to select the <code>Fileinfo</code> and <code>XSL</code> extensions when prompted by the installer as they are not selected by default.
 
 * .zip: you should get a copy of <code>go-pear</code> because sometimes it's not included with the download. You may need to manually install the <code>Fileinfo</code> and <code>XSL</code> extensions.
+
 During installation, **please choose a target path that doesn't contain spaces**, as this will prohibit some scripts to run correctly on Windows.
 
 This document assumes that PHP is installed in <code>C:\PHP</code>
 
-### Configure the PHP
+### Configure PHP
 The complete instruction on configuring PHP on your machine is available here at [this link](http://www.php.net/manual/en/install.windows.manual.php).
 
-In practice, PHP configuration comprises the following steps:
+In practice, PHP configuration comprises making the following changes in php.ini:
 
-* set cgi.force_redirect =0; search cgi.force_redirect in php.ini, uncomment cgi.force_redirect by removing ; at the begging of the line, and set the value to 0. 
-* set cgi.fix_pathinfo, search cgi.fix_pathinfo in php.ini, uncomment cgi.fix_pathinfo by removing ; at the beginning of the line. 
-* set fastcgi.impersonate = 0, search fastcgi.impersonate in php.ini, uncomment fastcgi.impersonate by removing ; at the beginning of the line, and set the value to 0. 
-* disabling fastcgi.logging, search fastcgi.logging in php.ini, uncomment fastcgi.logging by removing ; at the beginning of the line, set the value to 0.
-* set <code>date.timezone = "America/Los_Angeles"</code>
-* enable <code>extension=php_mbstring.dll</code>
-	
+* Search for `cgi.force_redirect`, uncomment it by removing the `;` at the begging of the line, and set the value to 0:
+
+    `cgi.force_redirect = 0`
+
+* Search for `cgi.fix_pathinfo`, uncomment it by removing the `;` at the beginning of the line:
+
+    `cgi.fix_pathinfo = 1`
+
+* Search for `fastcgi.impersonate`, uncomment it by removing the `;` at the beginning of the line, and set the value to 0:
+
+    `fastcgi.impersonate = 0`
+
+* Search for `fastcgi.logging`, uncomment it by removing the `;` at the beginning of the line, and set the value to 0:
+
+    `fastcgi.logging = 0`
+
+* Search for `extension=php_mbstring.dll`, uncomment it by removing the `;` at the beginning of the line:
+
+    `extension=php_mbstring.dll`
+
 ### Install, upgrade and configure PEAR
 From PHP source directory, type
-[deepakv: I didn;t have go-pear may be a clue on where to get it would help?]
 * <code>go-pear.bat</code>
 * select system for the system|local 
 * type enter for all the questions. 
@@ -50,12 +61,10 @@ From PHP source directory, type
 * upgrade PEAR to the latest version by executing this command: <code>pear upgrade PEAR</code>
 
 ### Install required libraries:
-Note: if you faced any problem first thing to do is to execute these commands:
+**Note:** If you face any problems, try executing these commands:
 
     pear clear-cache
     pear config-set preferred_state beta
-
-If that didn't work then you should tackle your mind and figure out the reason!
 
 Requires libraries are:
 
