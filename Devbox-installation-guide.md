@@ -84,18 +84,18 @@ Optional libraries are:
 ## Run the build (and Unit Test)
 Azure SDK PHP build include PHP documentation, unit testing and more. It is driven by ANT build system.
 
-PHP unit test suite depends on properly installed xDebug, the correct configuration of TMG client and the right Azure account credential. For xDebug installation, please refer to [xDebug installation page](http://xdebug.org/wizard.php)
+PHP unit test suite depends on properly installed xDebug and the right Azure account credential. For xDebug installation, please refer to [xDebug installation page](http://xdebug.org/wizard.php)
 
 ### Install Ant
 The full installation manual for ant is available at [Ant installation page](http://ant.apache.org/manual/install.html)
 
-The ant can be download from a mirror on [this page](http://ant.apache.org/bindownload.cgi)
+The ant tool can be download from a mirror at [Ant Binary Distributions](http://ant.apache.org/bindownload.cgi)
 
 Installation bottom line:
 
-* Extract the Ant to a place on your disk, e.g. C:\ant
-* Add the bin directory to your path. (add C:\ant\bin to your PATH)
-* Set the ANT_HOME environment variable to the directory where you installed Ant. On some operating systems, Ant's startup scripts can guess ANT_HOME (Unix dialects and Windows NT/2000), but it is better to not rely on this behavior. 
+* Extract the Ant to a place on your disk, e.g. `C:\ant`
+* Add the bin directory to your path. (add `C:\ant\bin` to your `PATH` environment variable)
+* Set the `ANT_HOME environment` variable to the directory where you installed Ant.
 
 ### Install QA tools
 PHP QA tools include the unit test, checkstyle,  code analysis and many other tools that is useful to ensure high quality PHP coding standard.
@@ -104,30 +104,27 @@ PHP QA tools include the unit test, checkstyle,  code analysis and many other to
     pear install pear.phpqatools.org/phpqatools pear.netpirates.net/phpDox
 
 ### Install Autoload
-The source code of Autoload is available at the [this website](https://github.com/theseer/Autoload), however, the installation can be completed in PEAR alone. The following three command will help you install Autoload.
+Use the following three commands to install Autoload:
 
     pear channel-discover pear.netpirates.net
     pear channel-discover components.ez.no
     pear install theseer/Autoload
 
-if you did that and faced error like this:
-
-    theseer/DirectoryScanner requires PHP extension "fileinfo"
-    theseer/Autoload requires package "theseer/DirectoryScanner" (version >= 1.1.0)
-    No valid packages found
-
-This is because fileinfo module hasn't been enabled. Make sure that <code>php_fileinfo.dll</code> reside in ext directory. If <code>php_fileinfo.dll</code> doesn't exist in ext directory, please download the zip file, and manually copy <code>php_fileinfo.dll</code> to the ext directory.
+**Note**: Autoload requires that PHP has the fileinfo module enabled. To enable, make sure that `php_fileinfo.dll` reside in ext directory. If `php_fileinfo.dll` doesn't exist in ext directory, please download the zip file, and manually copy `php_fileinfo.dll` to the ext directory.
 
 ### Install PHP Documentor
-The package page is in [this link](http://www.phpdoc.org/) and below are installation steps:
+The package page is at [phpDocumentor](http://www.phpdoc.org/), and can be installed through PEAR using:
 
     pear channel-discover pear.phpdoc.org
     pear install phpdoc/phpDocumentor-alpha
 
 ### Install Graphviz
-This tool is used by PHP Documentor to generate class diagram. Install it from [here](http://www.graphviz.org/Download_windows.php)
+This tool is used by PHP Documentor to generate class diagram. Install it from [Graphviz - Graph Visualization Software](http://www.graphviz.org/Download_windows.php)
 
+
+### Verify  the batch files
 Ensure that the following bat files reference the correct path to php.exe within them:
+
 * pdependent.bat
 * phpab.bat
 * phpcb.bat
@@ -138,6 +135,8 @@ Ensure that the following bat files reference the correct path to php.exe within
 * phpunit.bat
 
 ### Install vfsStream (Virtual File Stream)
+To install vfsStream, use the following commands:
+ 
     pear channel-discover pear.php-tools.net
     pear install pat/vfsStream-alpha
 
@@ -149,33 +148,28 @@ The unit test requires authenticated access of Windows Azure, a few environment 
 
 The storage service unit tests use the following environment variables:
 
-`AZURE_STORAGE_ACCOUNT`: name of the storage account used.
-
-`AZURE_STORAGE_KEY`: name of the storage account used.
+* `AZURE_STORAGE_ACCOUNT`: name of the storage account used.
+* `AZURE_STORAGE_KEY`: name of the storage account used.
 
 The Service Management unit tests use the following environment variables:
 
-`SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
+* `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
+* `SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. 
 
-`SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. 
-
-The \ sign in the path need to be escaped. For example c:\certificate\testCert.pem should be c:/certificate/testCert.pem .
+The `\` sign in the path need to be escaped. For example `c:\certificate\testCert.pem` should be `c:/certificate/testCert.pem`.
 
 The Service Bus unit tests use the following environment variables:
 
-`SERVICE_BUS_NAMESPACE`: The name space of the service bus. 
-
-`WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
-
-`WRAP_PASSWORD` : The password of the WRAP service. 
+* `SERVICE_BUS_NAMESPACE`: The name space of the service bus. 
+* `WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
+* `WRAP_PASSWORD` : The password of the WRAP service. 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
+
 * Create storage service (`AZURE_STORAGE_ACCOUNT` and `AZURE_STORAGE_KEY`)
 * Add management certificate to this subscription then use it is *.pem path. (`SERVICE_MANAGEMENT_CERTIFICATE_PATH`)
 
 To add a management certificate read more about [Managing Certificates in Windows Azure](http://msdn.microsoft.com/en-us/library/windowsazure/gg981929.aspx)
-
- If you do not know what is your team Sandbox subscription Id , contact Amit Sharma `Sharma.Amit@microsoft.com`
 
 ### Run the build (including unit test)
 using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
@@ -183,13 +177,13 @@ using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
 ## Install IDE
 
 ### Install Java Runtime
-Download Java Runtime from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk-7u3-download-1501626.html) and install. For 32 bit operating system, install jdk-7u3-windows-i586.exe, for 64 bit operating system, install jdk-7u3-windows-x64.exe.  
+Download Java Runtime from [Java SE Development Kit 7 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk-7u3-download-1501626.html) and install. For 32 bit operating system, install `jdk-7u3-windows-i586.exe`, for 64 bit operating system, install `jdk-7u3-windows-x64.exe`.
 
 ### Install Netbeans
-Netbeans is our preferred php editor you can pick up anything that you like. Download NetBeans full version from [here](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
+You can use Netbeans as your PHP editor. Download NetBeans full version from [NetBeans IDE 7.1.2 Download](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
 ### FAQ
-2. When I type `ant` the build fail in `phpunit` task without specifying any errors :(
+2. When I type `ant` the build fail in `phpunit` task without specifying any errors
 
 * Make sure that you've installed all required libraries and PHP extensions.
 * Make sure that you've added the environment variables and they are reflected in the cmd or NetBeans.
