@@ -5,25 +5,20 @@ Backlog (**bold for vNext focus**)
    * Code – stabilize, ZBB
    * How-to – may need an update
 
-* Service Bus
-   * Test – new “real world” functional tests and ET for ship quality
-   * Code – stabilize, ZBB
-   * How-to – may need an update
-
-* Test Debt
+* **Test Debt**
    * Improve test scenarios and automation
    * In-depth testing of existing code (stress, security, etc.)
 
-* Composer Package 
+* **Composer Package**
 
-* WebPI Client-Side Install
+* **WebPI Client-Side Install**
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
 
-* Service Runtime
+* **Service Runtime**
    * How-to to be written
    * Readme update based on how-to
 
-* Blob-based runtime installation (P1)
+* ***Blob-based runtime installation (P1)***
    * Late this week LCA approved carrying runtime bits on blob storage.
    * The original runtime scaffold I developed can now be put to use. 
    * Also need to implement commandlet improvements for it.
