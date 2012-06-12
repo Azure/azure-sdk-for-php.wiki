@@ -19,8 +19,7 @@
    * Readme update based on how-to
 
 * ***Blob-based runtime installation (P1)***
-   * Late this week LCA approved carrying runtime bits on blob storage.
-   * The original runtime scaffold I developed can now be put to use. 
+   * Install PHP runtime directly off blob storage from cached WebPI feed.
    * Also need to implement commandlet improvements for it.
 
 * ***Configuration Class (P1)***
