@@ -1,4 +1,4 @@
-**Bold** indicated vNext focus.
+**Bold** indicates vNext focus.
 
 * **Service Bus**
    * Test – new “real world” functional tests and ET for ship quality
