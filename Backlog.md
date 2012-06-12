@@ -1,4 +1,4 @@
-Backlog (**bold for vNext focus**)
+**Bold** indicated vNext focus.
 
 * **Service Bus**
    * Test – new “real world” functional tests and ET for ship quality
