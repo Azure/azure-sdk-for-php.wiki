@@ -23,7 +23,7 @@ Backlog (**bold for vNext focus**)
    * The original runtime scaffold I developed can now be put to use. 
    * Also need to implement commandlet improvements for it.
 
-* Configuration Class (P1)
+* ***Configuration Class (P1)***
    * Spec – almost done
    * Implement – not started
    * How-tos – update how-tos based on new config
