@@ -50,6 +50,8 @@
    * Cmdlet for adding memcached shim to web/worker
    * How-to for using it
 
+* JSON Support
+
 * Automatic Dependency download
    * User should not have to deploy dependency packages from PEAR, Composer, but just specify via package.xml/composer.json and installation should occur automatically on cloud services and websites.
 
