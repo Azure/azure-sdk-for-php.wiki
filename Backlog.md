@@ -51,6 +51,7 @@
    * How-to for using it
 
 * JSON Support
+   * Allow library to make REST calls with JSON payloads in addition to XML payloads
 
 * Automatic Dependency download
    * User should not have to deploy dependency packages from PEAR, Composer, but just specify via package.xml/composer.json and installation should occur automatically on cloud services and websites.
