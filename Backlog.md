@@ -43,6 +43,9 @@
    * Coordinate with Antares on xdebug story if any
    * How-to for it
 
+* Logging
+   * Easy surfacing of logs for Websites and Cloud Services via cmdlet (similar to Node)
+
 * Caching
    * Cmdlet for adding memcached shim to web/worker
    * How-to for using it
