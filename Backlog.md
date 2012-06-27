@@ -11,14 +11,16 @@
    * Service Runtime How-To + README
    * Composer across-the-board
 
-* **Blob-based runtime installation **
+* **Blob-based runtime installation**
    * Install PHP runtime directly off blob storage from cached WebPI feed.
    * Also need to implement commandlet improvements for it.
 
-* **Configuration Class **
+* **Configuration Class**
    * Spec – almost done
    * Implement – not started
    * How-tos – update how-tos based on new config
+
+* **Websites PHP.INI modification ability**
 
 * Cross-plat build script
 
