@@ -1,28 +1,21 @@
 **Bold** indicates vNext focus.
 
-* **Service Bus**
-   * Test – new “real world” functional tests and ET for ship quality
-   * Code – stabilize, ZBB
-   * How-to – may need an update
-
 * **Test Debt**
    * Improve test scenarios and automation
    * In-depth testing of existing code (stress, security, etc.)
 
-* **Composer Package**
-
 * **WebPI Client-Side Install**
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
 
-* **Service Runtime**
-   * How-to to be written
-   * Readme update based on how-to
+* **Docs**
+   * Service Runtime How-To + README
+   * Composer across-the-board
 
-* ***Blob-based runtime installation (P1)***
+* **Blob-based runtime installation **
    * Install PHP runtime directly off blob storage from cached WebPI feed.
    * Also need to implement commandlet improvements for it.
 
-* ***Configuration Class (P1)***
+* **Configuration Class **
    * Spec – almost done
    * Implement – not started
    * How-tos – update how-tos based on new config
