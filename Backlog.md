@@ -17,8 +17,8 @@
    * Also need to implement commandlet improvements for it.
 
 * **Configuration Class**
-   * Spec – almost done
-   * Implement – not started
+   * Spec
+   * Implement – in progress
    * How-tos – update how-tos based on new config
 
 * **Websites PHP.INI modification ability**
