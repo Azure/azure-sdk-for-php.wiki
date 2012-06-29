@@ -9,6 +9,7 @@
 
 * **Docs**
    * Service Runtime How-To + README
+   * Service Management How-To + README
    * Composer across-the-board
 
 * **Blob-based runtime installation**
