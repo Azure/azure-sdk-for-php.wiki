@@ -3,6 +3,7 @@
 * **Test Debt**
    * Improve test scenarios and automation
    * In-depth testing of existing code (stress, security, etc.)
+   * E2E testing
 
 * **WebPI Client-Side Install**
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
