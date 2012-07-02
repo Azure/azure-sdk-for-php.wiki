@@ -26,6 +26,10 @@
 
 * Cross-plat build script
 
+* PHP Versioning Story
+   * Ability to choose version in Azure Websites
+   * Ability to choose version in Azure Cloud Services
+
 * PHP 5.4 Support
    * Test client libs with 5.4
    * Scaffold installing PHP 5.4
