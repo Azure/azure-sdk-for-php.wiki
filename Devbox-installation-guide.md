@@ -1,6 +1,7 @@
 ## Accessing PHP SDK source code from GitHub
 ### Before you start
 1. Install the git client from [here](http://help.github.com/win-set-up-git/).
+2. Install ant from [here](http://ant.apache.org/manual/install.html).
 
 ### Download PHP SDK source code via Git
 You can perform this task either from Git Bash or from Git GUI:
