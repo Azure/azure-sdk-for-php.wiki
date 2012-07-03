@@ -142,7 +142,8 @@ To install vfsStream, use the following commands:
     pear install pat/vfsStream-alpha
 
 ### Install xDebug 
-The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration.
+The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration. 
+If you luckily using a Windows Machine, you can find the installation wizard which can help you through the installation process from here http://www.xdebug.org/wizard.php. 
 
 ### Configure Windows Azure Credentials
 The unit test requires authenticated access of Windows Azure, a few environment variables need to be configured on the dev box to enable unit test to get authorized properly. 
