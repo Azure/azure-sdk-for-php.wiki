@@ -185,7 +185,13 @@ Download Java Runtime from [Java SE Development Kit 7 Downloads](http://www.orac
 You can use Netbeans as your PHP editor. Download NetBeans full version from [NetBeans IDE 7.1.2 Download](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=php) and install following the instruction. This version of Netbeans has dependency of Java Runtime, as a result, please make sure JDK with version number > 1.6 installed properly. 
 
 ### FAQ
-2. When I type `ant` the build fail in `phpunit` task without specifying any errors
+1. When I type `ant` the build fail in `phpunit` task without specifying any errors
 
 * Make sure that you've installed all required libraries and PHP extensions.
 * Make sure that you've added the environment variables and they are reflected in the cmd or NetBeans.
+
+2. When I type ant phpab to generate WindowsAzure.php, I got the errors like this, what shall I do?
+[exec] Warning: date(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected 'America/Los_Angeles' for '-7.0/DST' instead in C:\PHP\PEAR\TheSeer\Autoload\autoloadbuilder.php on line 285
+
+The answer is to add the following line to php.ini
+date.timezone = America/Los_Angeles
