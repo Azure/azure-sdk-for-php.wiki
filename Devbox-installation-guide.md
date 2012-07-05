@@ -138,8 +138,8 @@ Ensure that the following bat files reference the correct path to php.exe within
 ### Install vfsStream (Virtual File Stream)
 To install vfsStream, use the following commands:
  
-    pear channel-discover pear.php-tools.net
-    pear install pat/vfsStream-alpha
+   pear channel-discover pear.bovigo.org
+   pear install bovigo/vfsStream-beta
 
 ### Install xDebug 
 The binary of xDebug can be found [here](http://xdebug.org/download.php), please find one according to your machine's configuration. 
