@@ -8,7 +8,7 @@
 * **WebPI Client-Side Install**
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
 
-* **Docs**
+* **Documentation**
    * Service Runtime How-To + README
    * Service Management How-To + README
    * Composer across-the-board
@@ -32,13 +32,15 @@
 
 * Convenience Layer
 
+* June Release REST API Changes support
+
 * PHP 5.4 Support
    * Test client libs with 5.4
    * Scaffold installing PHP 5.4
    * Cmdlets for choosing runtime version
 
-* Service Management
-   * Hosted Services – not implemented
+* Service Management Hosted Services
+   * APIs - Implement
    * How-to – not started
 
 * Xdebug (remote debugging)
