@@ -174,9 +174,11 @@ To to have these credentials you just need Windows Azure subscription Id which w
 To add a management certificate read more about [Managing Certificates in Windows Azure](http://msdn.microsoft.com/en-us/library/windowsazure/gg981929.aspx)
 
 ### Configure your PHP memory limit for code coverage reports
-The code coverage reports generation scripts requires more memory than what is default is php.ini, we recommend that you set `memory_limit` to `-1` so you don't receive error like that when coverage reports are being generated:
+The code coverage reports generation scripts require more memory than what is default in php.ini. The scripts throws this error while generating code coverage reports
 
    Allowed memory size of 134217728 bytes exhausted
+
+To overcome this limitation set `memory_limit` config in php.ini to `-1`.
 
 ### Run the build (including unit test)
 using cmd.exe, navigate to the PHP SDK project directory, type <code>ant</code>
