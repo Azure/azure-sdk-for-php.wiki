@@ -176,7 +176,7 @@ To add a management certificate read more about [Managing Certificates in Window
 ### Configure your PHP memory limit for code coverage reports
 The code coverage reports generation scripts require more memory than what is default in php.ini. The scripts throws this error while generating code coverage reports
 
-   Allowed memory size of 134217728 bytes exhausted
+    Allowed memory size of 134217728 bytes exhausted
 
 To overcome this limitation set `memory_limit` config in php.ini to `-1`.
 
