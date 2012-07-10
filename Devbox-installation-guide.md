@@ -157,6 +157,7 @@ The Service Management unit tests use the following environment variables:
 
 * `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
 * `SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. 
+* `SSL_CERTIFICATE_AUTHORITY_PATH` : The path to a file containing certificate authority. The certificate authority file can be obtained from [CURL's website](http://curl.haxx.se/ca/cacert.pem). This name of this enviroment variable and the content is identical to the one in the requirement below for service bus unit test. 
 
 The `\` sign in the path need to be escaped. For example `c:\certificate\testCert.pem` should be `c:/certificate/testCert.pem`.
 
@@ -166,7 +167,7 @@ The Service Bus unit tests use the following environment variables:
 * `WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
 * `WRAP_PASSWORD` : The password of the WRAP service. 
 * `SERVICE_BUS_CERTIFICATE_PATH` : The path to a certificate. 
-* `SSL_CERTIFICATE_AUTHORITY_PATH` : The path to a file containing certificate authority. The certificate authority file can be obtained from [CURL's website](http://curl.haxx.se/ca/cacert.pem). 
+* `SSL_CERTIFICATE_AUTHORITY_PATH` : The path to a file containing certificate authority. The certificate authority file can be obtained from [CURL's website](http://curl.haxx.se/ca/cacert.pem). This name of this enviroment variable and the content is identical to the one in the requirement above for service management unit test. 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 
