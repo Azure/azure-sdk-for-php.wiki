@@ -55,6 +55,8 @@
    * Cmdlet for adding memcached shim to web/worker
    * How-to for using it
 
+* CDN API support
+
 * JSON Support
    * Allow library to make REST calls with JSON payloads in addition to XML payloads
 
