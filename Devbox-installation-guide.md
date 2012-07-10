@@ -165,6 +165,8 @@ The Service Bus unit tests use the following environment variables:
 * `SERVICE_BUS_NAMESPACE`: The name space of the service bus. 
 * `WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
 * `WRAP_PASSWORD` : The password of the WRAP service. 
+* `SERVICE_BUS_CERTIFICATE_PATH` : The path to a certificate. 
+* `SSL_CERTIFICATE_AUTHORITY_PATH` : The path to a file containing certificate authority. The certificate authority file can be obtained from [CURL's website](http://curl.haxx.se/ca/cacert.pem). 
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 
