@@ -1,4 +1,4 @@
-**Bold** indicates vNext focus.
+**Bold** indicates work in progress.
 
 * **Test Debt**
    * Improve test scenarios and automation
