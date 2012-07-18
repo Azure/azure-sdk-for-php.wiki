@@ -1,8 +1,8 @@
 **Bold** indicates work in progress.
 
-* Test Debt
-   * Improve test scenarios and automation
-   * In-depth testing of existing code (stress, security, etc.)
+* **Test Debt**
+   * Improve automation - running functional tests
+   * In-depth testing of existing code (stress, security, etc.)?
    * E2E testing
 
 * **Documentation**
