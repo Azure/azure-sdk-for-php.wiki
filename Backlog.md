@@ -5,24 +5,24 @@
    * In-depth testing of existing code (stress, security, etc.)
    * E2E testing
 
-* **WebPI Client-Side Install**
-   * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
-
 * **Documentation**
+   * Service Runtime How-To
    * Service Management How-To + README
-   * Composer across-the-board
 
 * **Blob-based runtime installation**
    * Install PHP runtime directly off blob storage from cached WebPI feed.
-   * Also need to implement commandlet improvements for it.
+* **WebPI Client-Side Install**
+   * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
+
+* **PHP Versioning Story**
+   * Ability to choose version in Azure Cloud Services - cmdlet improvements / runtime collab
+   * Ability to choose version in Azure Websites
 
 * **Websites PHP.INI modification ability**
 
-* Cross-plat build script
+* **Samples**
 
-* PHP Versioning Story
-   * Ability to choose version in Azure Websites
-   * Ability to choose version in Azure Cloud Services
+* Cross-plat build script
 
 * Convenience Layer
 
@@ -56,8 +56,6 @@
 
 * Automatic Dependency download
    * User should not have to deploy dependency packages from PEAR, Composer, but just specify via package.xml/composer.json and installation should occur automatically on cloud services and websites.
-
-* Web Sites PHP Configurability: php.ini, compiled extension installation ability
 
 * Misc Content
   * How-Tos
