@@ -9,18 +9,12 @@
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
 
 * **Documentation**
-   * Service Runtime How-To + README
    * Service Management How-To + README
    * Composer across-the-board
 
 * **Blob-based runtime installation**
    * Install PHP runtime directly off blob storage from cached WebPI feed.
    * Also need to implement commandlet improvements for it.
-
-* **Configuration Class**
-   * Spec
-   * Implement – in progress
-   * How-tos – update how-tos based on new config
 
 * **Websites PHP.INI modification ability**
 
