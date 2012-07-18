@@ -1,41 +1,40 @@
 **Bold** indicates work in progress.
 
-* **Test Debt**
+* Test Debt
    * Improve test scenarios and automation
    * In-depth testing of existing code (stress, security, etc.)
    * E2E testing
 
-* **Documentation**
+* Documentation
    * Service Runtime How-To
    * Service Management How-To + README
 
-* **Blob-based runtime installation**
+* PHP 5.4 Support
+   * Test client libs with 5.4
+   * Runtime story for PHP 5.4 (plugs into items below)
+
+* Blob-based runtime installation
    * Install PHP runtime directly off blob storage from cached WebPI feed.
-* **WebPI Client-Side Install**
+
+* WebPI Client-Side Install
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
 
-* **PHP Versioning Story**
+* PHP Versioning Story
    * Ability to choose version in Azure Cloud Services - cmdlet improvements / runtime collab
    * Ability to choose version in Azure Websites
 
-* **Websites PHP.INI modification ability**
+* Additional API Support
+   * Service Management for Hosted Services
+   * June Release REST API Changes support
+   * CDN address call
 
-* **Samples**
+* Websites PHP.INI modification ability
+
+* Samples
 
 * Cross-plat build script
 
 * Convenience Layer
-
-* June Release REST API Changes support
-
-* PHP 5.4 Support
-   * Test client libs with 5.4
-   * Scaffold installing PHP 5.4
-   * Cmdlets for choosing runtime version
-
-* Service Management Hosted Services
-   * APIs - Implement
-   * How-to – not started
 
 * Xdebug (remote debugging)
    * Cmdlet for adding xdebug to web/worker
@@ -49,8 +48,6 @@
    * Cmdlet for adding memcached shim to web/worker
    * How-to for using it
 
-* CDN API support
-
 * JSON Support
    * Allow library to make REST calls with JSON payloads in addition to XML payloads
 
@@ -59,9 +56,13 @@
 
 * Misc Content
   * How-Tos
+     * Add extensions to PHP in Windows Azure Websites
+     * Use the Emulators with the PHP SDK
      * Scheduling Tasks
-     * Using PHP 5.2 (legacy support)
+     * Using PHP 5.2 (legacy support) how-to or blog post
+     * Symfony with the PHP SDK
   * Tutorials
-     * Develop+deploy with a PHP framework
+     * Migrating a WordPress blog to Windows Azure Websites
+     * Using the PHP SDK to build a WordPress plugin. 
      * Develop+deploy with a PHP IDE
      * Website + VM hosting NoSQL DB
