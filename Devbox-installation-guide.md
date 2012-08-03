@@ -156,7 +156,6 @@ The storage service unit tests use the following environment variables:
 The Service Management unit tests use the following environment variables:
 
 * `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
-* `AZURE_PACKAGE_URL`: URL for a valid azure package uploaded on a storage service on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_CONFIGURATION`: The simple service configuration file for the package located in `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`. The service has to include one web role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`: URL for a valid azure package uploaded in windows azure blob on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
 * `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_CONFIGURATION`: The complex service configuration file for the package located in `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`. The service has to include one web role and one worker role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
