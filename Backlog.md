@@ -28,6 +28,8 @@
 
 * **CDN address call**
 
+* Mock server (to accelerate unit tests)
+
 * June Release REST API Changes support
 
 * Samples
