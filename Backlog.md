@@ -4,9 +4,11 @@
    * Ability to choose version in Azure Cloud Services - cmdlet improvements / runtime collab
    * Ability to choose version in Azure Websites
 
+
 * **Blob-based runtime installation**
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.3
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.4
+
 
 * **Stabilization**
 
