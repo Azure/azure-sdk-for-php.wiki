@@ -4,11 +4,11 @@
    * Ability to choose version in Azure Cloud Services - cmdlet improvements / runtime collab
    * Ability to choose version in Azure Websites
 
+* **Tutorial for Cloud Services: adding a role, version picking, php.ini & extensions**
 
 * **Blob-based runtime installation**
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.3
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.4
-
 
 * **Stabilization**
 
@@ -23,7 +23,7 @@
 
 * Documentation
    * Service Runtime How-To
-   * How-To on configuring PHP on Websites, Cloud Services - php.ini & extensions
+   * How-To on configuring PHP on Websites
 
 * WebPI Client-Side Install
    * Remake PHP installation in WebPI – WebPI install of PHP on devbox currently has no path support, no PEAR, no uninstall ability. We should allocate resources to remake the way WebPI installs PHP.
