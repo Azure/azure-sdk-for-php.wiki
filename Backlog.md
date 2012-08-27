@@ -8,12 +8,12 @@
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.3
    * Install PHP runtime directly off blob storage from cached WebPI feed - PHP 5.4
 
+* ** Stabilization **
+
 * June Release REST API Changes support
 
 * Automatic Dependency download
    * User should not have to deploy dependency packages from PEAR, Composer, but just specify via package.xml/composer.json and installation should occur automatically on cloud services and websites.
-
-* ** Stabilization **
 
 * **Test Debt**
    * Mock server (to accelerate unit tests)
