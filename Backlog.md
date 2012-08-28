@@ -34,6 +34,8 @@
 
 * Cross-plat build script
 
+* Remove all library dependencies
+
 * Convenience Layer
 
 * Xdebug (remote debugging)
