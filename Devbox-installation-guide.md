@@ -54,7 +54,7 @@ In practice, PHP configuration comprises making the following changes in php.ini
     `extension=php_mbstring.dll`
 
 ### Install, upgrade and configure PEAR
-From PHP source directory, type
+From install folder for the PHP runtime, type
 * <code>go-pear.bat</code>
 * select system for the system|local 
 * type enter for all the questions. 
