@@ -53,6 +53,11 @@ In practice, PHP configuration comprises making the following changes in php.ini
 
     `extension=php_mbstring.dll`
 
+* To enable error reporting set these flags
+
+   display_errors = On
+   display_startup_errors = On
+
 ### Install, upgrade and configure PEAR
 From install folder for the PHP runtime, type
 * <code>go-pear.bat</code>
@@ -96,7 +101,7 @@ Installation bottom line:
 
 * Extract the Ant to a place on your disk, e.g. `C:\ant`
 * Add the bin directory to your path. (add `C:\ant\bin` to your `PATH` environment variable)
-* Set the `ANT_HOME environment` variable to the directory where you installed Ant.
+* Set the `ANT_HOME` environment variable to the directory where you installed Ant.
 
 ### Install QA tools
 PHP QA tools include the unit test, checkstyle,  code analysis and many other tools that is useful to ensure high quality PHP coding standard.
