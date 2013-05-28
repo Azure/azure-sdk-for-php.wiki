@@ -55,8 +55,10 @@ In practice, PHP configuration comprises making the following changes in php.ini
 
 * To enable error reporting set these flags
 
+```
    display_errors = On
    display_startup_errors = On
+```
 
 ### Install, upgrade and configure PEAR
 From install folder for the PHP runtime, type
