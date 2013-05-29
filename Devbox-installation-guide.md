@@ -157,8 +157,7 @@ The unit test requires authenticated access of Windows Azure, a few environment 
 
 The storage service unit tests use the following environment variables:
 
-* `AZURE_STORAGE_ACCOUNT`: name of the storage account used.
-* `AZURE_STORAGE_KEY`: name of the storage account used.
+* `AZURE_STORAGE_CONNECTION_STRING`: [Connection string](http://msdn.microsoft.com/en-us/library/windowsazure/ee758697.aspx) to the test storage account.
 
 The Service Management unit tests use the following environment variables:
 
