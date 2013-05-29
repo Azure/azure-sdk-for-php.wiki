@@ -161,12 +161,11 @@ The storage service unit tests use the following environment variables:
 
 The Service Management unit tests use the following environment variables:
 
-* `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`: the subscription id.
+* `AZURE_SERVICE_MANAGEMENT_CONNECTION_STRING`: The service management connection string. The format is `ServiceManagementEndpoint=$endpoint;SubscriptionID=$subscriptionId;CertificatePath=$pathToPemFile`
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_CONFIGURATION`: The simple service configuration file for the package located in `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`. The service has to include one web role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`: URL for a valid azure package uploaded in windows azure blob on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
 * `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_CONFIGURATION`: The complex service configuration file for the package located in `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`. The service has to include one web role and one worker role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
 * `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`: URL for a valid complex azure package uploaded in windows azure blob on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
-* `SERVICE_MANAGEMENT_CERTIFICATE_PATH`: path to an **already added** certificate to `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`. 
 * `SSL_CERTIFICATE_AUTHORITY_PATH` : The path to a file containing certificate authority. The certificate authority file can be obtained from [CURL's website](http://curl.haxx.se/ca/cacert.pem). This name of this enviroment variable and the content is identical to the one in the requirement below for service bus unit test. 
 
 The `\` sign in the path need to be escaped. For example `c:\certificate\testCert.pem` should be `c:/certificate/testCert.pem`.
