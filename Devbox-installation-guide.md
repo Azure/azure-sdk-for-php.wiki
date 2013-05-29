@@ -171,9 +171,7 @@ The `\` sign in the path need to be escaped. For example `c:\certificate\testCer
 
 The Service Bus unit tests use the following environment variables:
 
-* `SERVICE_BUS_NAMESPACE`: The name space of the service bus. 
-* `WRAP_AUTHENTICATION_NAME` : The user name of the WRAP service. 
-* `WRAP_PASSWORD` : The password of the WRAP service. 
+* `AZURE_SERVICE_BUS_CONNECTION_STRING`: The [connection string](http://msdn.microsoft.com/en-us/library/windowsazure/jj149830.aspx) of the test account for service bus.
 
 To to have these credentials you just need Windows Azure subscription Id which will let you:
 
