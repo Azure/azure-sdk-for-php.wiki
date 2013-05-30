@@ -79,7 +79,42 @@ From install folder for the PHP runtime, type
     pear clear-cache
     pear config-set preferred_state beta
 
-Requires libraries are:
+You can copy/past this script and it will install all the required libraries
+```
+pear config-set preferred_state beta
+
+pear upgrade PEAR
+pear clear-cache
+
+pear install http_request2
+pear install mail_mime
+pear install Mail_mimeDecode
+pear install PEAR_PackageFileManager2
+pear clear-cache
+
+pear channel-discover pear.pirum-project.org
+pear install pirum/Pirum
+pear clear-cache
+
+pear config-set auto_discover 1
+pear install pear.phpqatools.org/phpqatools pear.netpirates.net/phpDox
+pear clear-cache
+
+pear channel-discover pear.netpirates.net
+pear channel-discover components.ez.no
+pear install theseer/Autoload
+pear clear-cache
+
+pear channel-discover pear.phpdoc.org
+pear install phpdoc/phpDocumentor-alpha
+pear clear-cache
+
+pear channel-discover pear.bovigo.org
+pear install bovigo/vfsStream-beta
+pear clear-cache
+```
+
+The detailed description for each one is here:
 
 * [HTTP_Request2](http://pear.php.net/package/HTTP_Request2/): <code>pear install http_request2</code>
 * [Mail_Mime](http://pear.php.net/package/Mail_Mime): <code>pear install mail_mime</code>
