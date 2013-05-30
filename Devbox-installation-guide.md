@@ -60,6 +60,11 @@ In practice, PHP configuration comprises making the following changes in php.ini
    display_startup_errors = On
 ```
 
+* Set the default time zone:
+```
+date.timezone = America/Los_Angeles
+```
+
 ### Install, upgrade and configure PEAR
 From install folder for the PHP runtime, type
 * <code>go-pear.bat</code>
