@@ -25,7 +25,7 @@
 
   3. Select system for the system|local 
   4. Type enter for all the questions. 
-  5. When go-pear.bat is completed, a new file `PEAR_ENV.reg` will be created. Run the file to register environment variables for the administrator. 
+  5. When go-pear.phar is completed, a new file `PEAR_ENV.reg` will be created. Run the file to register environment variables for the administrator. 
   6. Run the `PEAR_ENV.reg` from a normal command prompt so the normal user can access PEAR.
   6. Reboot so the environment variables will be applied.
 
@@ -45,8 +45,8 @@
   pear channel-discover pear.phpdoc.org
   pear install phpdoc/phpDocumentor-alpha
   ```
-
-6. Install xDebug. Follow the instructions from the [installation wizard](http://www.xdebug.org/wizard.php).
+6. Install Git for Windows from [here](https://help.github.com/articles/set-up-git#platform-windows).
+7. Install xDebug. Follow the instructions from the [installation wizard](http://www.xdebug.org/wizard.php).
 
 ### Configure Windows Azure Credentials
 The unit test requires authenticated access of Windows Azure, a few environment variables need to be configured on the test box to enable unit test to get authorized properly. The envrionment variables should be set up like this:
