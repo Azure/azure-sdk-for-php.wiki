@@ -93,7 +93,7 @@ For the tests to work properly, each service that is tested should be empty. For
 From a command prompt in the `azure-sdk-for-php` folder, run:
 ```bat
 REM Run the main unit tests
-phpunit
+phpunit -c phpunit.xml.dist
 REM Run the extended integration tests
 phpunit -c phpunit.functional.xml.dist
 ```
