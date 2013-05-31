@@ -85,9 +85,6 @@ set SERVICE_MANAGEMENT_SUBSCRIPTION_ID=c4a9870f-...
 ### Configure Windows Azure Accounts
 
 For the tests to work properly, each service that is tested should be empty. For example, the blob service should have no blobs or containers, there should be no queues, etc.
-
-**TODO**: Explain how to set up the `SERVICE_MANAGEMENT_*` variables.
-
 ### Running the tests
 
 From a command prompt in the `azure-sdk-for-php` folder, run:
