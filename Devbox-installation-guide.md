@@ -204,7 +204,7 @@ The Service Management unit tests use the following environment variables:
 * `AZURE_SERVICE_MANAGEMENT_CONNECTION_STRING`: The service management connection string. The format is `ServiceManagementEndpoint=$endpoint;SubscriptionID=$subscriptionId;CertificatePath=$pathToPemFile`
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_CONFIGURATION`: The simple service configuration file for the package located in `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`. The service has to include one web role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
 * `SERVICE_MANAGEMENT_SIMPLE_PACKAGE_URL`: URL for a valid azure package uploaded in windows azure blob on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
-* `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_CONFIGURATION`: The complex service configuration file for the package located in `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`. The service has to include one web role and one worker role with default values. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
+* `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_CONFIGURATION`: The complex service configuration file for the package located in `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`. The service has to include one web role and one worker role with 2 instances for each. This file is commonly called `ServiceConfiguration.Cloud.cscfg`. 
 * `SERVICE_MANAGEMENT_COMPLEX_PACKAGE_URL`: URL for a valid complex azure package uploaded in windows azure blob on `SERVICE_MANAGEMENT_SUBSCRIPTION_ID`.
 
 The `\` sign in the path need to be escaped. For example `c:\certificate\testCert.pem` should be `c:/certificate/testCert.pem`.
