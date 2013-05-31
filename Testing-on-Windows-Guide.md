@@ -46,6 +46,15 @@
   pear install phpdoc/phpDocumentor-alpha
   ```
 6. Install Git for Windows from [here](https://help.github.com/articles/set-up-git#platform-windows).
+7. Create test folder and Download PHP SDK source code via Git
+
+From Git Bash, type the following command
+
+    git clone https://github.com/WindowsAzure/azure-sdk-for-php.git
+If need to switch to dev branch, type command
+    cd azure-sdk-for-php
+    git checkout dev
+
 7. Install xDebug. Follow the instructions from the [installation wizard](http://www.xdebug.org/wizard.php).
 
 ### Configure Windows Azure Credentials
