@@ -1,7 +1,7 @@
 ## Install PHP and libraries
 
 1. Install PHP via the [Web Platform Installer](http://www.windowsazure.com/en-us/downloads/).
-   choose PHP from SDK list, then click the download arrow for Windows
+   choose PHP from SDK list, then click the download arrow for Windows, 
    it should download PHP 5.3.24 and Azure Emulators and its other dependent products, it should install the PHP runtime to `C:\Program Files (x86)\IIS Express\PHP\v5.3`
 
 2. Add the install folder to your path.
