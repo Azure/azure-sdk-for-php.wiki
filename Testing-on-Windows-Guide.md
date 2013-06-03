@@ -4,7 +4,7 @@
    choose PHP from SDK list, then click the download arrow for Windows, 
    it should download PHP 5.3.24 and Azure Emulators and its other dependent products, it will install the PHP runtime to `C:\Program Files (x86)\IIS Express\PHP\v5.3`
 
-2. Add the PHP install folder to your path at Environment Variables.
+2. Add the PHP install folder to the path at Environment Variables.
 
 3. Setup error reporting to easily debug test failures.  Edit the `php.ini` file in the install folder, changing the values of the following properties:
 
