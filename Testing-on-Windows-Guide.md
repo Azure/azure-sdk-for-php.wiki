@@ -14,8 +14,7 @@
   display_startup_errors = on
   ```
 
-4. Install, upgrade and configure PEAR. From the [PEAR instructions](http://pear.php.net/manual/en/installation.getting.php):
-
+4. Install, upgrade and configure PEAR. 
   1. Request [go-pear.phar](http://pear.php.net/go-pear.phar) in your browser and save the output to a local file `go-pear.phar`at php runtime path
   2. From an administrator command prompt, run
 
