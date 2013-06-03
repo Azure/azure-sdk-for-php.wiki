@@ -51,7 +51,7 @@
     ```
     git clone https://github.com/WindowsAzure/azure-sdk-for-php.git
     ```
-    then type command for the branch you like to run (eg. dev branchI, if run on master branch, no need to run git checkout dev cmd)
+    then type command for the branch you like to run (eg. dev branch here, if run on master branch, no need to run "git checkout dev" cmd below)
     ```
     cd azure-sdk-for-php
     git checkout dev
