@@ -51,7 +51,7 @@
     ```
     git clone https://github.com/WindowsAzure/azure-sdk-for-php.git
     ```
-    If need to switch to dev branch, type command
+    type command (if run on master branch, no need to run the following cmd)
     ```
     cd azure-sdk-for-php
     git checkout dev
