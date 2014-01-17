@@ -209,6 +209,11 @@ The Service Management unit tests use the following environment variables:
 
 The `\` sign in the path need to be escaped. For example `c:\certificate\testCert.pem` should be `c:/certificate/testCert.pem`.
 
+The Media Services unit tests use the following environment variables:
+
+* `AZURE_MEDIA_SERVICES_ACCOUNT_NAME`: The “Media Service Account Name” you can find it by clicking “Manage Keys” button at Azure control panel.
+* `AZURE_MEDIA_SERVICES_ACCESS_KEY`: The “Primary Media Service access key” or “Secondary media service access key” you can find it by clicking “Manage Keys” button at Azure control panel.
+
 The Service Bus unit tests use the following environment variables:
 
 * `AZURE_SERVICE_BUS_CONNECTION_STRING`: The [connection string](http://msdn.microsoft.com/en-us/library/windowsazure/jj149830.aspx) of the test account for service bus.
