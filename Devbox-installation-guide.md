@@ -16,7 +16,7 @@ From Git Bash, type the following command
 
 ## Install PHP and libraries
 ### Install PHP binary
-You need the **thread safe version** of PHP to be able to run the unit tests. Development is currently done using PHP v5.3.
+You need the **thread safe version** of PHP to be able to run the unit tests. Development is currently done using PHP v5.6+.
 
 Download: 
 
